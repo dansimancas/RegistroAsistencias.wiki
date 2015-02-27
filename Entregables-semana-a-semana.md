@@ -15,7 +15,7 @@ A lo largo de las semanas paralelamente adelantar el diseño de la interfaz de u
 * Documentación
 * Wireframe: visualización para el cliente
 
-## Semana 7.
+## Semana 7
 * Adicionar a la API un mecanismo para capturar datos de asistencia
 * Adicionar a la API un mecanismo para enviar los datos de asistencia a la BD.
 * Modelar tablas en la base de datos de asistencia 
