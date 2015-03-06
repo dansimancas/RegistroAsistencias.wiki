@@ -1,5 +1,6 @@
 ## .env
-`
+`   
+   
     APP_ENV=local
     APP_DEBUG=true
     APP_KEY=SomeRandomString
