@@ -1,5 +1,5 @@
 ## .env
-APP_ENV=local
+`APP_ENV=local
 APP_DEBUG=true
 APP_KEY=SomeRandomString
 RAO_CURRENT_TERM=201510
@@ -16,4 +16,4 @@ MAIL_DRIVER=smtp
 MAIL_HOST=mailtrap.io
 MAIL_PORT=2525
 MAIL_USERNAME=null
-MAIL_PASSWORD=null
+MAIL_PASSWORD=null`
