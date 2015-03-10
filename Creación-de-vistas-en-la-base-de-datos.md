@@ -2,12 +2,15 @@
 ##Vista StudentsByCourse
 Accedemos a nuestra base de datos (en Ubuntu), con el terminal:
 ` mysql -u root -p`
+
 `use rao;`
+
 Creando la vista:
-   create view StudentsByCourse as select
-    -> a.NRC_PERIODO_KEY as NRC,
-    -> a.NOMBREASIGNATURA as SUBJECT,
-    -> a.DOCENTEID as TEACHERID,
+`
+     create view StudentsByCourse as select
+     -> a.NRC_PERIODO_KEY as NRC,
+     -> a.NOMBREASIGNATURA as SUBJECT,
+     -> a.DOCENTEID as TEACHERID,
     -> b.ID as STUDENTID,
     -> b.NOMBRES as NAMES,
     -> b.APELLIDOS as LASTNAMES,
@@ -19,3 +22,4 @@ Creando la vista:
     -> SIRIUS_TEACHERS as d
     -> where a.DOCENTEID = d.ID and c.IDNUMBER = a.NRC_PERIODO_KEY and b.ID = c.USERNAME
     -> ORDER BY a.NOMBREASIGNATURA ASC;
+`
