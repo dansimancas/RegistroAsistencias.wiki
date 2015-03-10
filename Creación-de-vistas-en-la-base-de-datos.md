@@ -7,7 +7,9 @@ Accedemos a nuestra base de datos (en Ubuntu), con el terminal:
 `use rao;`
 
 Creando la vista:
+
 `
+     
      create view StudentsByCourse as select
 
      -> a.NRC_PERIODO_KEY as NRC,
