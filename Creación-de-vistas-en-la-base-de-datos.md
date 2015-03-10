@@ -61,4 +61,4 @@ Creando la vista:
 
     where a.DOCENTEID = b.ID
 
-    ORDER BY a.NOMBREASIGNATURA;
+    ORDER BY a.DOCENTEID;
