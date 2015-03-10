@@ -62,3 +62,40 @@ Creando la vista:
     where a.DOCENTEID = b.ID
 
     ORDER BY a.DOCENTEID;
+
+
+## CoursesByStudent
+
+    create view CoursesByStudent as select
+
+    b.USERNAME as STUDENTID,
+
+    a.NOMBREASIGNATURA as SUBJECTNAME,
+
+    a.NRC_PERIODO_KEY as NRC,
+
+    a.SECCION as SECTION,
+
+    c.DOCENTEID as TEACHERID,
+
+    c.NOMBRES as NAMES,
+
+    c.APELLIDOS as LASTNAMES
+
+    from SIRIUS_COURSES as a,
+
+    SIRIUS_SAVIOEXTERNAL as b,
+
+    SIRIUS_TEACHERS as c,
+
+    SIRIUS_STUDENTS as d
+
+    where b.USERNAME = d.ID and 
+
+    b.IDNUMBER  = C.NRC_PERIODO_KEY 
+
+    and c.ID = a.DOCENTEID
+    
+    and b.ROLE = 'student'
+
+    ORDER BY b.USERNAME;
