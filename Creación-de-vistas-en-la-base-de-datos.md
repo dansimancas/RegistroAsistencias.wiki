@@ -76,7 +76,7 @@ Creando la vista:
 
     a.SECCION as SECTION,
 
-    c.DOCENTEID as TEACHERID,
+    c.ID as TEACHERID,
 
     c.NOMBRES as NAMES,
 
@@ -92,7 +92,7 @@ Creando la vista:
 
     where b.USERNAME = d.ID and 
 
-    b.IDNUMBER  = C.NRC_PERIODO_KEY 
+    and b.IDNUMBER  = a.NRC_PERIODO_KEY
 
     and c.ID = a.DOCENTEID
     
