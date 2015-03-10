@@ -90,7 +90,7 @@ Creando la vista:
 
     SIRIUS_STUDENTS as d
 
-    where b.USERNAME = d.ID and 
+    where b.USERNAME = d.ID
 
     and b.IDNUMBER  = a.NRC_PERIODO_KEY
 
