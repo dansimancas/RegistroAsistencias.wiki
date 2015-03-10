@@ -8,7 +8,6 @@ Accedemos a nuestra base de datos (en Ubuntu), con el terminal:
 
 Creando la vista:
 
-`
      
      create view StudentsByCourse as select
 
@@ -39,4 +38,27 @@ Creando la vista:
     -> where a.DOCENTEID = d.ID and c.IDNUMBER = a.NRC_PERIODO_KEY and b.ID = c.USERNAME
 
     -> ORDER BY a.NOMBREASIGNATURA ASC;
-`
+
+## VistaCoursesByTeacher
+
+    create view CoursesByTeacher as select
+
+    a.NOMBREASIGNATURA as SUBJECTNAME,
+
+    a.NRC_PERIODO_KEY as NRC,
+
+    a.SECCION as SECTION,
+
+    a.DOCENTEID as TEACHERID,
+
+    b.NOMBRES as NAMES,
+
+    b.APELLIDOS as LASTNAMES
+
+    from SIRIUS_COURSES as a,
+
+    SIRIUS_TEACHERS as b
+
+    where a.DOCENTEID = b.ID
+
+    ORDER BY a.NOMBREASIGNATURA;
