@@ -1,6 +1,7 @@
 # Vistas en MySQL
 ##Vista StudentsByCourse
 Accedemos a nuestra base de datos (en Ubuntu), con el terminal:
+
 ` mysql -u root -p`
 
 `use rao;`
