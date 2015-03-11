@@ -1,13 +1,12 @@
 # Vistas en MySQL
-##Vista StudentsByCourse
-Accedemos a nuestra base de datos (en Ubuntu), con el terminal:
+
+Para crear una vista, primero que todo accedemos a nuestra base de datos (en Ubuntu), con el terminal:
 
 ` mysql -u root -p`
 
 `use rao;`
 
-Creando la vista:
-
+##Vista StudentsByCourse
      
      create view StudentsByCourse as select
 
