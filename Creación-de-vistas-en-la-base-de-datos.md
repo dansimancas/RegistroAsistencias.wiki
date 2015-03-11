@@ -39,7 +39,7 @@ Creando la vista:
 
     -> ORDER BY a.NOMBREASIGNATURA ASC;
 
-## VistaCoursesByTeacher
+## Vista CoursesByTeacher
 
     create view CoursesByTeacher as select
 
@@ -64,7 +64,7 @@ Creando la vista:
     ORDER BY a.DOCENTEID;
 
 
-## CoursesByStudent
+## Vista CoursesByStudent
 
     create view CoursesByStudent as select
 
