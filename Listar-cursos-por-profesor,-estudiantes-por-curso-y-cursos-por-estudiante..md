@@ -1,30 +1,37 @@
 ## MODELOS
 1. Crear modelo CoursesByTeacherModel
+
 Escribir en la terminal en el directorio RegistroAsistencias/server5
 
 `php artisan make:model CoursesByTeacherModel`
 
 Dentro del modelo:
+
 `protected $table = 'CoursesByTeacher';`
 
 2. Crear modelo CoursesByStudentModel
+
 Escribir en la terminal en el directorio RegistroAsistencias/server5
 
 `php artisan make:model CoursesByStudentModel`
 
 Dentro del modelo:
+
 `protected $table = 'CoursesByStudent';`
 
 3. Crear modelo StudentsByCourseModel
+
 Escribir en la terminal en el directorio RegistroAsistencias/server5
 
 `php artisan make:model StudentsByCourseModel`
 
 Dentro del modelo:
+
 `protected $table = 'StudentsByCourse';`
 
 ## CONTROLADOR
 Crear controlador CoursesController
+
 Escribir en la terminal en el directorio RegistroAsistencias/server5
 
 `php artisan make:controller CoursesController`
