@@ -67,36 +67,24 @@ Para crear una vista, primero que todo accedemos a nuestra base de datos (en Ubu
 
 ## Vista CoursesByStudent
 
-    create view CoursesByStudent as select
+drop view CoursesByStudent;
 
-    b.USERNAME as STUDENTID,
-
-    a.NOMBREASIGNATURA as SUBJECTNAME,
-
-    a.NRC_PERIODO_KEY as NRC,
-
-    a.SECCION as SECTION,
-
-    c.ID as TEACHERID,
-
-    c.NOMBRES as NAMES,
-
-    c.APELLIDOS as LASTNAMES
-
-    from SIRIUS_COURSES as a,
-
-    SIRIUS_SAVIOEXTERNAL as b,
-
-    SIRIUS_TEACHERS as c,
-
-    SIRIUS_STUDENTS as d
-
-    where b.USERNAME = d.ID
-
-    and b.IDNUMBER  = a.NRC_PERIODO_KEY
-
-    and c.ID = a.DOCENTEID
-    
-    and b.ROLE = 'student'
-
-    ORDER BY b.USERNAME;
+create view CoursesByStudent as select
+b.USERNAME as STUDENTID,
+d.nombres as studentname,
+d.apellidos as studentlastname,
+a.NOMBREASIGNATURA as SUBJECTNAME,
+a.NRC_PERIODO_KEY as NRC,
+a.SECCION as SECTION,
+c.ID as TEACHERID,
+c.NOMBRES as NAMES,
+c.APELLIDOS as LASTNAMES
+from SIRIUS_COURSES as a,
+SIRIUS_SAVIOEXTERNAL as b,
+SIRIUS_TEACHERS as c,
+SIRIUS_STUDENTS as d
+where b.USERNAME = d.ID
+and b.IDNUMBER  = a.NRC_PERIODO_KEY
+and c.ID = a.DOCENTEID
+and b.ROLE = 'student'
+ORDER BY b.USERNAME;
