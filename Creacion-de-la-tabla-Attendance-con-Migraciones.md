@@ -6,8 +6,8 @@
             
            php artisan make:migration create_Attendance --create=Attendance
 
-3. Nos dirigimos al proyecto RegistroAsistencias, nos ubicamos en la tabla creada y le agregamos lo siguiente
-           
+3. Nos dirigimos al proyecto RegistroAsistencias, nos ubicamos en la tabla creada y le agregamos los campos que contendra esta tabla
+
             $table->string('StudentId',10);
             $table->string('CourseId',15);
             $table->integer('Attendance',4);
