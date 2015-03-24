@@ -1,0 +1,20 @@
+1.Abrimos la consola y digitamos el siguiente comando
+
+           php artisan migrate:install
+
+2. Creamos la tabla
+            
+           php artisan make:migration create_Attendance --create=Attendance
+
+3. Nos dirigimos al proyecto RegistroAsistencias, nos ubicamos en la tabla creada y le agregamos lo siguiente
+           
+            $table->string('StudentId',10);
+            $table->string('CourseId',15);
+            $table->integer('Attendance',4);
+            $table->timestamps();
+
+4. volvemos a la consola y colocamos
+            
+            php artisan migrate
+
+
