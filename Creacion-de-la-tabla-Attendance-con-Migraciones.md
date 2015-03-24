@@ -1,4 +1,4 @@
-1.Abrimos la consola y digitamos el siguiente comando
+1.Abrimos la consola y nos ubicamos en nuestro proyecto RegistroAsistencias/server5,luego colocamos
 
            php artisan migrate:install
 
