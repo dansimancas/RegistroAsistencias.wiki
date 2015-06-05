@@ -11,12 +11,10 @@ Function:
 > `}`
 
 where we call it:
-public void onClickStudentName(View v, TextView t) {
-..
-line 150
-..
-}
+> `public void onClickStudentName(View v, TextView t) {`
+> `..`
+> `}`
 
 
 how we call it:
-RemoveJSONArray(studentAttendances,i);
+> `studentAttendances = RemoveJSONArray(studentAttendances,i);`
