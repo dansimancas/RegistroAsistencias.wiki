@@ -18,3 +18,6 @@ where we call it:
 
 how we call it:
 > `studentAttendances = RemoveJSONArray(studentAttendances,i);`
+
+fuente
+> http://stackoverflow.com/questions/3639031/why-isnt-there-a-removeint-position-method-in-androids-jsonarray
