@@ -19,5 +19,5 @@ where we call it:
 how we call it:
 > `studentAttendances = RemoveJSONArray(studentAttendances,i);`
 
-fuente
+source
 > http://stackoverflow.com/questions/3639031/why-isnt-there-a-removeint-position-method-in-androids-jsonarray
